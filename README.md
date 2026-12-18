@@ -10,7 +10,7 @@
   🔭 I’m currently working on Data Engineering Projects
 - 🌱 I’m currently Improving My Problem Solving & Data Engineering Concepts
 - 👯 I’m looking to collaborate with others.
-- 🥅 2023 Goals: Contribute more to Open Source project.
+- 🥅 2027 Goals: Contribute more to Open Source project.
 <br />
 
 -->
