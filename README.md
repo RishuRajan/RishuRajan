@@ -1,12 +1,12 @@
 
-<!-- ==================== PROFILE HEADER ==================== -->
+<!-- ================================================= -->
+<!--                  PROFILE HEADER                   -->
+<!-- ================================================= -->
 
 <h1 align="center">
-  <img src="https://raw.githubusercontent.com/RishuRajan/RishuRajan/master/GIF/Earth.gif"
-       width="28" alt="Earth">
+  <img src="./GIF/Earth.gif" width="28" alt="Earth">
   Hello, &lt;coders/&gt;!
-  <img src="https://raw.githubusercontent.com/RishuRajan/RishuRajan/master/GIF/Hi.gif"
-       width="40" alt="Hi">
+  <img src="./GIF/Hi.gif" width="40" alt="Hi">
 </h1>
 
 <h3 align="center">Hi, I'm Rishu Rajan 👋</h3>
@@ -16,7 +16,9 @@
        alt="Profile Views">
 </p>
 
-<!-- ==================== INTRODUCTION ==================== -->
+<!-- ================================================= -->
+<!--                  INTRODUCTION                     -->
+<!-- ================================================= -->
 
 <img align="right"
      height="250"
@@ -43,44 +45,71 @@
 
 ---
 
-<!-- ==================== TECH STACK ==================== -->
+<!-- ================================================= -->
+<!--                    TECH STACK                     -->
+<!-- ================================================= -->
 
 ## 🛠️ Tech Stack
 
-### Programming Languages
+### 💻 Programming Languages
 
 <p>
-  <img src="https://img.shields.io/badge/C-333333?style=flat&logo=c&logoColor=white" alt="C">
-  <img src="https://img.shields.io/badge/C++-333333?style=flat&logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/Python-333333?style=flat&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/JavaScript-333333?style=flat&logo=javascript&logoColor=white" alt="JavaScript">
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C">
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
 </p>
 
-### Web Technologies
+### 🗄️ Database & Search Technologies
 
 <p>
-  <img src="https://img.shields.io/badge/HTML5-333333?style=flat&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-333333?style=flat&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/Bootstrap-333333?style=flat&logo=bootstrap&logoColor=white" alt="Bootstrap">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white" alt="Elasticsearch">
+  <img src="https://img.shields.io/badge/Redis%20Graph-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="RedisGraph">
 </p>
 
-### Database
+### ☁️ Cloud Platforms
 
 <p>
-  <img src="https://img.shields.io/badge/SQL-333333?style=flat&logo=postgresql&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="GCP">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS">
 </p>
 
-### Tools & Technologies
+### 📊 Monitoring & Observability
 
 <p>
-  <img src="https://img.shields.io/badge/Git-333333?style=flat&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-333333?style=flat&logo=github&logoColor=white" alt="GitHub">
-  <img src="https://img.shields.io/badge/VS_Code-333333?style=flat&logo=visual-studio-code&logoColor=white" alt="VS Code">
+  <img src="https://img.shields.io/badge/Kibana-E8478B?style=for-the-badge&logo=kibana&logoColor=white" alt="Kibana">
+</p>
+
+### 🔄 Messaging & Streaming
+
+<p>
+  <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka">
+</p>
+
+### ⚙️ Development Tools & IDEs
+
+<p>
+  <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white" alt="PyCharm">
+  <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA">
+  <img src="https://img.shields.io/badge/Eclipse%20IDE-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white" alt="Eclipse">
+  <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" alt="Visual Studio">
+</p>
+
+### 🐳 DevOps & Project Management
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes">
 </p>
 
 ---
 
-<!-- ==================== CONNECT WITH ME ==================== -->
+<!-- ================================================= -->
+<!--                  CONNECT WITH ME                  -->
+<!-- ================================================= -->
 
 ## 🤝 Connect With Me
 
@@ -103,11 +132,13 @@
 
 ---
 
-<!-- ==================== FEATURED REPOSITORIES ==================== -->
+<!-- ================================================= -->
+<!--               FEATURED REPOSITORIES               -->
+<!-- ================================================= -->
 
 ## 📚 Featured Repositories
 
-| Repository | Stars | Forks | Issues | Pull Requests |
+| Repository | ⭐ Stars | 🍴 Forks | 🛎 Issues | 📬 Pull Requests |
 |---|---|---|---|---|
 | [Data Science](https://github.com/RishuRajan/Data-Science) | ![Stars](https://img.shields.io/github/stars/RishuRajan/Data-Science?style=flat-square) | ![Forks](https://img.shields.io/github/forks/RishuRajan/Data-Science?style=flat-square) | ![Issues](https://img.shields.io/github/issues/RishuRajan/Data-Science?style=flat-square) | ![PRs](https://img.shields.io/github/issues-pr/RishuRajan/Data-Science?style=flat-square) |
 | [Competitive Programming](https://github.com/RishuRajan/Data-Structure-And-Algorithm-with-Competitive-Programming) | ![Stars](https://img.shields.io/github/stars/RishuRajan/Data-Structure-And-Algorithm-with-Competitive-Programming?style=flat-square) | ![Forks](https://img.shields.io/github/forks/RishuRajan/Data-Structure-And-Algorithm-with-Competitive-Programming?style=flat-square) | ![Issues](https://img.shields.io/github/issues/RishuRajan/Data-Structure-And-Algorithm-with-Competitive-Programming?style=flat-square) | ![PRs](https://img.shields.io/github/issues-pr/RishuRajan/Data-Structure-And-Algorithm-with-Competitive-Programming?style=flat-square) |
@@ -116,27 +147,56 @@
 
 ---
 
-<!-- ==================== GITHUB STATISTICS ==================== -->
+<!-- ================================================= -->
+<!--                 GITHUB STATISTICS                 -->
+<!-- ================================================= -->
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=RishuRajan&theme=tokyonight&hide_border=true"
-       alt="GitHub Streak Statistics">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=RishuRajan&show_icons=true&theme=tokyonight&hide_border=true"
+    alt="GitHub Statistics"
+    height="180"
+  />
 </p>
 
 ---
 
-<!-- ==================== GITHUB ACTIVITY ==================== -->
+<!-- ================================================= -->
+<!--                 GITHUB STREAK                     -->
+<!-- ================================================= -->
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com/?user=RishuRajan&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak Statistics"
+  />
+</p>
+
+---
+
+<!-- ================================================= -->
+<!--              GITHUB ACTIVITY GRAPH                -->
+<!-- ================================================= -->
 
 ## 📈 GitHub Activity Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RishuRajan&theme=react-dark&hide_border=true&area=true"
-       alt="GitHub Activity Graph">
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=RishuRajan&theme=react-dark&hide_border=true&area=true"
+    alt="Rishu Rajan GitHub Activity Graph"
+    width="100%"
+  />
 </p>
 
 ---
+
+<!-- ================================================= -->
+<!--                     FOOTER                        -->
+<!-- ================================================= -->
 
 <p align="center">
   <b>Thanks for visiting my profile! 😊</b>
