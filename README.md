@@ -1,16 +1,20 @@
 
 <!--
-### Hey There 👋👩🏾‍💻<img src="https://github.com/RishuRajan/RishuRajan/blob/master/Hello.gif" width="500px">
+<h2 align="center">Hey There 👋👩🏾‍💻</h2>
+
+<p align="center">
+  <img src="https://github.com/RishuRajan/RishuRajan/blob/master/Hello.gif" width="400" alt="Hello GIF">
+</p>
 ![Profile Count](https://komarev.com/ghpvc/?username=RishuRajan) 
 [![HitCount](http://hits.dwyl.com/RishuRajan/RishuRajan/RishuRajan.svg)](http://hits.dwyl.com/RishuRajan/RisuRajan/RishuRajan) 
 <p align="center"> <h1> I'm Rishu Rajan &emsp;</h1></p>
 <p>Have a look on my <strong> <a href = "https://rishurajan.github.io/NewPortfolio.github.io/index.html">PORTFOLIO </a></strong> </p>
  <img align="right" alt="GIF" src="https://github.com/RishuRajan/RishuRajan/blob/master/new_image_2023.gif+?raw=true" width="500" height="320" />
   
-  🔭 I’m currently working on Data Engineering Projects
-- 🌱 I’m currently Improving My Problem Solving & Data Engineering Concepts
+  🔭 I’m currently working on AI and ML Projects
+- 🌱 I’m currently improving my problem-solving & Data Engineering Concepts
 - 👯 I’m looking to collaborate with others.
-- 🥅 2027 Goals: Contribute more to Open Source project.
+- 🥅 2027 Goals: Contribute more to open-source projects.
 <br />
 
 -->
@@ -60,7 +64,7 @@
   ![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-333333?style=flat&logo=visual-studio-code&logoColor=007ACC)
 
 
-### connect with me:
+### Connect with me:
 	
 [![](https://img.shields.io/badge/LinkedIn-rishurajan-blue)](https://www.linkedin.com/in/rishu-r-512007156/)
 [![](https://img.shields.io/badge/Gmail-rishurajan57-red)](mailto:rishurajan57@gmail.com)
@@ -183,7 +187,7 @@
 <img height="120" alt="Thanks for visiting me" width="100%" src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/marquee.svg" />
 
 
-## 😎Snake Enjoying 2021 Contributions of Github
+## 😎Snake Enjoying 2021 Contributions on GitHub
 ## <img src="https://github.com/RishuRajan/RishuRajan/blob/master/Rishu_Rajan_Contribution_2021.svg" width="1000px">
 -->
 
